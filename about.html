@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="About SREEJAY TJ - Electronics & Instrumentation Engineer">
+<title>About | SREEJAY TJ</title>
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#111c33;
+  --text:#e5e7eb;
+  --accent:#f97316;
+  --muted:#94a3b8;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* NAV */
+header{
+  position:sticky;
+  top:0;
+  background:#0b1220;
+  border-bottom:1px solid #1f2a44;
+  z-index:1000;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 2rem;
+  flex-wrap:wrap;
+}
+
+.navbar a{
+  color:var(--text);
+  text-decoration:none;
+  margin:0 0.5rem;
+  padding:0.5rem 0.8rem;
+  border-radius:6px;
+}
+
+.navbar a.active{
+  background:var(--accent);
+  color:#000;
+}
+
+.navbar a:hover,
+.navbar a:focus{
+  outline:2px solid var(--accent);
+}
+
+/* SKIP LINK */
+.skip-link{
+  position:absolute;
+  top:-40px;
+  left:0;
+  background:#000;
+  color:#fff;
+  padding:8px;
+}
+.skip-link:focus{
+  top:0;
+}
+
+/* MAIN */
+main{
+  max-width:1000px;
+  margin:auto;
+  padding:2rem;
+}
+
+/* PROFILE */
+.profile{
+  display:flex;
+  gap:2rem;
+  align-items:center;
+  flex-wrap:wrap;
+  margin-bottom:2rem;
+}
+
+.profile img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  border:3px solid var(--accent);
+  object-fit:cover;
+}
+
+h1{
+  margin-bottom:0.5rem;
+}
+
+/* SECTIONS */
+section{
+  margin-top:2rem;
+}
+
+h2{
+  border-left:4px solid var(--accent);
+  padding-left:0.7rem;
+  margin-bottom:1rem;
+}
+
+/* SKILLS + LANGUAGES */
+.badges span{
+  display:inline-block;
+  background:var(--card);
+  padding:0.4rem 0.7rem;
+  margin:0.3rem;
+  border-radius:6px;
+  font-size:0.9rem;
+  border:1px solid #1f2a44;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:1.5rem;
+  border-top:1px solid #1f2a44;
+  color:var(--muted);
+}
+
+/* BACK TO TOP */
+.back-to-top{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--accent);
+  color:#000;
+  padding:0.7rem 0.9rem;
+  border-radius:50%;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .navbar{
+    flex-direction:column;
+    gap:0.5rem;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header>
+<nav class="navbar">
+  <strong>SREEJAY TJ</strong>
+  <div>
+    <a href="index.html">Home</a>
+    <a class="active" href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+</header>
+
+<main id="main">
+
+<!-- PROFILE -->
+<section class="profile">
+  <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400"
+       alt="Profile photo of SREEJAY TJ">
+
+  <div>
+    <h1>About Me</h1>
+    <p>
+      I am an Electronics and Instrumentation Engineering student with strong hands-on experience in electronics,
+      embedded systems, industrial training, and programming. I enjoy building real-world engineering solutions.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section>
+  <h2>Skills</h2>
+  <div class="badges">
+    <span>HTML & CSS</span>
+    <span>Python</span>
+    <span>Embedded Systems</span>
+    <span>Welding</span>
+    <span>IoT</span>
+    <span>Photography</span>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section>
+  <h2>Education</h2>
+  <ul>
+    <li>B-Tech in Electronics & Instrumentation Engineering, FISAT (2025–2029)</li>
+  </ul>
+</section>
+
+<!-- LANGUAGES (NEW SECTION) -->
+<section>
+  <h2>Languages</h2>
+  <div class="badges">
+
+    <span>English – Fluent</span>
+    <span>Malayalam – Fluent</span>
+    <span>Hindi – Intermediate</span>
+    <span>German – Intermediate</span>
+    <span>Japanese – Basic</span>
+    <span>Tamil – Intermediate</span>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 SREEJAY TJ</p>
+</footer>
+
+<a class="back-to-top" href="#top">↑</a>
+
+</body>
+</html>

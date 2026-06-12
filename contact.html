@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact SREEJAY TJ">
+<title>Contact | SREEJAY TJ</title>
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#111c33;
+  --text:#e5e7eb;
+  --accent:#f97316;
+  --muted:#94a3b8;
+}
+
+*{box-sizing:border-box; margin:0; padding:0; font-family:Arial;}
+
+body{background:var(--bg); color:var(--text);}
+
+header{position:sticky; top:0; background:#0b1220; border-bottom:1px solid #1f2a44;}
+
+.navbar{display:flex; justify-content:space-between; padding:1rem 2rem; flex-wrap:wrap;}
+
+.navbar a{color:var(--text); margin:0 0.5rem; padding:0.5rem; text-decoration:none; border-radius:6px;}
+.navbar a.active{background:var(--accent); color:#000;}
+
+main{max-width:700px; margin:auto; padding:2rem;}
+
+form{
+  display:flex;
+  flex-direction:column;
+  gap:1rem;
+}
+
+input, select, textarea{
+  padding:0.7rem;
+  border-radius:6px;
+  border:1px solid #1f2a44;
+  background:#0b1220;
+  color:var(--text);
+}
+
+input:focus, select:focus, textarea:focus{
+  outline:2px solid var(--accent);
+}
+
+.buttons{
+  display:flex;
+  gap:1rem;
+}
+
+button{
+  padding:0.6rem 1rem;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.submit{background:var(--accent); color:#000;}
+.reset{background:#1f2a44; color:var(--text);}
+
+footer{text-align:center; padding:1.5rem; color:var(--muted); border-top:1px solid #1f2a44;}
+
+.back-to-top{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--accent);
+  color:#000;
+  padding:0.7rem;
+  border-radius:50%;
+}
+
+@media(max-width:768px){
+  .navbar{flex-direction:column;}
+}
+</style>
+</head>
+
+<body id="top">
+
+<header>
+<nav class="navbar">
+<strong>SREEJAY TJ</strong>
+<div>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
+  <a class="active" href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<h1>Contact</h1>
+
+<p>Email: sreejayjayan0@gmail.com</p>
+<p>LinkedIn: linkedin.com/in/sreejay-tj</p>
+<p>GitHub: github.com/sreej4y-dev</p>
+
+<form>
+<label for="name">Full Name *</label>
+<input id="name" type="text" required>
+
+<label for="email">Email *</label>
+<input id="email" type="email" required>
+
+<label for="subject">Subject</label>
+<select id="subject">
+<option>Project Inquiry</option>
+<option>Collaboration</option>
+<option>General</option>
+</select>
+
+<p>Preferred Contact</p>
+<label><input type="radio" name="contact"> Email</label>
+<label><input type="radio" name="contact"> Phone</label>
+
+<label for="msg">Message</label>
+<textarea id="msg" rows="5"></textarea>
+
+<label><input type="checkbox"> Subscribe to updates</label>
+
+<div class="buttons">
+<button class="submit" type="submit">Send</button>
+<button class="reset" type="reset">Clear</button>
+</div>
+</form>
+
+</main>
+
+<footer>
+<p>© 2026 SREEJAY TJ</p>
+</footer>
+
+<a class="back-to-top" href="#top">↑</a>
+
+</body>
+</html>

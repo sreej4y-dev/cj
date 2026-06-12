@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of SREEJAY TJ - Electronics & Instrumentation Engineer and Web Developer">
+<title>SREEJAY TJ | Portfolio</title>
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#111c33;
+  --text:#e5e7eb;
+  --accent:#f97316;
+  --muted:#94a3b8;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* NAV */
+header{
+  position:sticky;
+  top:0;
+  background:#0b1220;
+  border-bottom:1px solid #1f2a44;
+  z-index:1000;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 2rem;
+  flex-wrap:wrap;
+}
+
+.navbar a{
+  color:var(--text);
+  text-decoration:none;
+  margin:0 0.5rem;
+  padding:0.5rem 0.8rem;
+  border-radius:6px;
+}
+
+.navbar a.active{
+  background:var(--accent);
+  color:#000;
+}
+
+.navbar a:hover,
+.navbar a:focus{
+  outline:2px solid var(--accent);
+}
+
+/* HERO */
+.hero{
+  min-height:80vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:2rem;
+  background:linear-gradient(135deg,#0f172a,#0b1220);
+}
+
+.hero-content{
+  max-width:900px;
+}
+
+/* IMAGE (NEW TOP SECTION) */
+.hero img{
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  border:4px solid var(--accent);
+  object-fit:cover;
+  margin-bottom:1.5rem;
+  box-shadow:0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* NAME */
+.hero h1{
+  font-size:6vw;
+  letter-spacing:2px;
+  margin-bottom:0.5rem;
+}
+
+/* TITLE */
+.hero h2{
+  font-size:2vw;
+  color:var(--accent);
+  margin-bottom:1rem;
+  font-weight:normal;
+}
+
+/* DESCRIPTION */
+.hero p{
+  color:var(--muted);
+  font-size:1.1rem;
+  max-width:700px;
+  margin:auto;
+}
+
+/* SECTIONS */
+section{
+  max-width:1100px;
+  margin:auto;
+  padding:3rem 2rem;
+}
+
+h2{
+  border-left:4px solid var(--accent);
+  padding-left:0.7rem;
+  margin-bottom:1.5rem;
+}
+
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.5rem;
+}
+
+.card{
+  flex:1 1 250px;
+  background:var(--card);
+  padding:1.2rem;
+  border-radius:12px;
+  border:1px solid #1f2a44;
+  transition:transform 0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+/* CTA */
+.cta{
+  text-align:center;
+  margin-top:2rem;
+}
+
+.cta a{
+  display:inline-block;
+  background:var(--accent);
+  color:#000;
+  padding:0.7rem 1.2rem;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:1.5rem;
+  border-top:1px solid #1f2a44;
+  color:var(--muted);
+}
+
+/* BACK TO TOP */
+.back-to-top{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--accent);
+  color:#000;
+  padding:0.7rem 0.9rem;
+  border-radius:50%;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero h1{font-size:10vw;}
+  .hero h2{font-size:5vw;}
+  .navbar{flex-direction:column; gap:0.5rem;}
+}
+</style>
+</head>
+
+<body id="top">
+
+<header>
+<nav class="navbar">
+  <strong>SREEJAY TJ</strong>
+  <div>
+    <a class="active" href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+
+    <!-- IMAGE ABOVE NAME -->
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=500"
+         alt="Profile photo of SREEJAY TJ">
+
+    <h1>SREEJAY TJ</h1>
+
+    <h2>Electronics & Instrumentation Engineering</h2>
+
+    <p>
+      Engineering student passionate about embedded systems, industrial electronics,
+      programming, and building real-world technical solutions.
+    </p>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am an Electronics and Instrumentation Engineering student with strong hands-on industrial experience in electronics,
+    machining, embedded systems, and programming. I enjoy combining hardware and software to build practical solutions.
+  </p>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>Featured Projects</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>Responsive personal portfolio built with HTML & CSS.</p>
+    </div>
+
+    <div class="card">
+      <h3>ESP32 Security System</h3>
+      <p>IoT-based real-time monitoring and alert system.</p>
+    </div>
+
+    <div class="card">
+      <h3>Arduino Automation</h3>
+      <p>Embedded systems and sensor-based automation projects.</p>
+    </div>
+  </div>
+
+  <div class="cta">
+    <a href="projects.html">View All Projects</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 SREEJAY TJ | Electronics & Instrumentation Engineer</p>
+</footer>
+
+<a class="back-to-top" href="#top">↑</a>
+
+</body>
+</html>

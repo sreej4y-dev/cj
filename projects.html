@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Projects of SREEJAY TJ - Electronics & Web Development Portfolio">
+<title>Projects | SREEJAY TJ</title>
+
+<style>
+:root{
+  --bg:#0f172a;
+  --card:#111c33;
+  --text:#e5e7eb;
+  --accent:#f97316;
+  --muted:#94a3b8;
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* NAVBAR */
+header{
+  position:sticky;
+  top:0;
+  background:#0b1220;
+  border-bottom:1px solid #1f2a44;
+  z-index:1000;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 2rem;
+  flex-wrap:wrap;
+}
+
+.navbar a{
+  color:var(--text);
+  margin:0 0.5rem;
+  padding:0.5rem 0.8rem;
+  border-radius:6px;
+  text-decoration:none;
+}
+
+.navbar a.active{
+  background:var(--accent);
+  color:#000;
+}
+
+.navbar a:hover,
+.navbar a:focus{
+  outline:2px solid var(--accent);
+}
+
+/* TITLE */
+main{
+  max-width:1200px;
+  margin:auto;
+  padding:2rem;
+}
+
+h1{
+  margin-bottom:1.5rem;
+  border-left:4px solid var(--accent);
+  padding-left:0.7rem;
+}
+
+/* PROJECT GRID */
+.projects{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1.5rem;
+  justify-content:center;
+}
+
+/* CARD */
+.card{
+  flex:1 1 280px;
+  background:var(--card);
+  border:1px solid #1f2a44;
+  border-radius:12px;
+  overflow:hidden;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* IMAGE */
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  display:block;
+}
+
+/* CONTENT */
+.card-content{
+  padding:1rem;
+}
+
+.card h3{
+  margin-bottom:0.5rem;
+}
+
+.card p{
+  color:var(--muted);
+  font-size:0.95rem;
+  margin-bottom:0.8rem;
+}
+
+/* TECH TAGS */
+.tech span{
+  display:inline-block;
+  background:#1f2a44;
+  padding:0.3rem 0.6rem;
+  margin:0.2rem;
+  border-radius:6px;
+  font-size:0.75rem;
+}
+
+/* BUTTON */
+button{
+  margin-top:1rem;
+  padding:0.6rem 0.9rem;
+  width:100%;
+  background:var(--accent);
+  color:#000;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:1.5rem;
+  margin-top:2rem;
+  border-top:1px solid #1f2a44;
+  color:var(--muted);
+}
+
+/* BACK TO TOP */
+.back-to-top{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:var(--accent);
+  color:#000;
+  padding:0.7rem 0.9rem;
+  border-radius:50%;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .navbar{
+    flex-direction:column;
+    gap:0.5rem;
+  }
+}
+</style>
+</head>
+
+<body id="top">
+
+<header>
+<nav class="navbar">
+  <strong>SREEJAY TJ</strong>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a class="active" href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<h1>Projects</h1>
+
+<div class="projects">
+
+<!-- PROJECT 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200" alt="Portfolio website design">
+<div class="card-content">
+<h3>Personal Portfolio Website</h3>
+<p>A responsive portfolio showcasing skills, projects, and professional identity.</p>
+<div class="tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>Design</span>
+</div>
+<button>View Case Study</button>
+</div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=1200" alt="Landing page UI design">
+<div class="card-content">
+<h3>Product Landing Page</h3>
+<p>A modern landing page designed for marketing and conversion optimization.</p>
+<div class="tech">
+<span>HTML</span>
+<span>CSS</span>
+<span>UI/UX</span>
+</div>
+<button>View Case Study</button>
+</div>
+</div>
+
+<!-- PROJECT 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200" alt="IoT security system dashboard">
+<div class="card-content">
+<h3>ESP32 Security System</h3>
+<p>IoT-based security system with real-time sensor monitoring and cloud alerts.</p>
+<div class="tech">
+<span>ESP32</span>
+<span>C++</span>
+<span>IoT</span>
+</div>
+<button>View Case Study</button>
+</div>
+</div>
+
+<!-- PROJECT 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200" alt="Arduino electronics project setup">
+<div class="card-content">
+<h3>Arduino Projects Collection</h3>
+<p>Embedded systems experiments using sensors, automation, and microcontrollers.</p>
+<div class="tech">
+<span>Arduino</span>
+<span>C</span>
+<span>Electronics</span>
+</div>
+<button>View Case Study</button>
+</div>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+<p>© 2026 SREEJAY TJ | Built with HTML & CSS</p>
+</footer>
+
+<a class="back-to-top" href="#top">↑</a>
+
+</body>
+</html>
